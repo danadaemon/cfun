@@ -1,0 +1,19 @@
+# ==========================================
+# C Project Build Artifacts
+# ==========================================
+# Ignore the directories where object files and binaries are generated
+build/
+bin/
+
+# In case files are compiled directly into the root or src folders:
+*.o
+*.out
+*.exe
+*.app
+
+# macOS system files
+.DS_Store
+
+# Text editor backups
+*.swp
+*~
